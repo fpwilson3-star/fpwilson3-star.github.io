@@ -1071,7 +1071,11 @@ def update_episodes_js(slug, headline):
     if f"'{slug}'" in content or f'"{slug}"' in content:
         return
 
-    new_entry = f"    {{ slug: '{slug}', title: '{nav_title}' }},\n"
+    # Escape for a single-quoted JS string: an unescaped apostrophe ("What's
+    # the deal with milk?") is a syntax error that kills the nav site-wide, and
+    # prerender_nav.EPISODE_RE silently skips the entry.
+    js_title = nav_title.replace('\\', '\\\\').replace("'", "\\'")
+    new_entry = f"    {{ slug: '{slug}', title: '{js_title}' }},\n"
     content = re.sub(r'(\n  \];\n\n  const linkStyle)', f'\n{new_entry}\\1', content)
     js_path.write_text(content, encoding='utf-8')
 

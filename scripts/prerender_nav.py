@@ -27,12 +27,14 @@ MUTED_STYLE = 'font-family:var(--font-mono);font-size:0.85rem;color:var(--color-
 NAV_DIV_RE = re.compile(r'(<div id="episode-nav"[^>]*>).*?(</div>)', re.DOTALL)
 RELATED_DIV_RE = re.compile(r'(<div id="related-episodes"[^>]*>).*?(</div>)', re.DOTALL)
 NAV_ANCHOR = '    <div id="episode-nav"'
-EPISODE_RE = re.compile(r"\{\s*slug:\s*'([^']+)'\s*,\s*title:\s*'([^']*)'\s*\}")
+# Titles are single-quoted JS strings, so an apostrophe arrives escaped (\').
+EPISODE_RE = re.compile(r"\{\s*slug:\s*'([^']+)'\s*,\s*title:\s*'((?:[^'\\]|\\.)*)'\s*\}")
 
 
 def parse_episodes():
     src = Path('js/episodes.js').read_text(encoding='utf-8')
-    episodes = EPISODE_RE.findall(src)
+    episodes = [(slug, re.sub(r'\\(.)', r'\1', title))
+                for slug, title in EPISODE_RE.findall(src)]
     if not episodes:
         sys.exit('ERROR: could not parse EPISODES array from js/episodes.js')
     return episodes
