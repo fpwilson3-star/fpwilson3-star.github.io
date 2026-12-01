@@ -66,6 +66,8 @@
 
     { slug: 'do-hair-loss-treatments-actually-work', title: 'Do hair loss treatments actually work?' },
 
+    { slug: 'whats-the-deal-with-milk', title: 'What\'s the deal with milk? What the evidence says about whole vs. skim, raw milk, and plant milks' },
+
   ];
 
   const linkStyle = 'font-family:var(--font-mono);font-size:0.85rem;color:var(--color-accent);text-decoration:none;';

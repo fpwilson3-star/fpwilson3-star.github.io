@@ -351,6 +351,7 @@ CLUSTERS = {
         "what-does-intermittent-fasting-actually-do",
         "is-organic-food-actually-better",
         "are-artificial-food-dyes-bad-for-you",
+        "whats-the-deal-with-milk",
     ],
     "Biohacking & recovery trends": [
         "cold-plunges-saunas-health-benefits",
@@ -393,6 +394,7 @@ CLUSTERS = {
         "wellness-fads-grab-bag-what-actually-works",
         "is-organic-food-actually-better",
         "are-artificial-food-dyes-bad-for-you",
+        "whats-the-deal-with-milk",
     ],
     "Health technology": [
         "how-mrna-vaccines-work",
