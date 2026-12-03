@@ -68,6 +68,8 @@
 
     { slug: 'whats-the-deal-with-milk', title: 'What\'s the deal with milk? What the evidence says about whole vs. skim, raw milk, and plant milks' },
 
+    { slug: 'whats-the-deal-with-iron-ferritin-fatigue-supplements', title: 'What\'s the deal with iron? Ferritin, fatigue, and when supplements actually help' },
+
   ];
 
   const linkStyle = 'font-family:var(--font-mono);font-size:0.85rem;color:var(--color-accent);text-decoration:none;';
