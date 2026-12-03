@@ -328,6 +328,7 @@ CLUSTERS = {
         "how-much-protein-do-you-actually-need",
         "does-bovine-colostrum-actually-work",
         "what-does-the-sun-actually-do-to-your-health",
+        "whats-the-deal-with-iron-ferritin-fatigue-supplements",
     ],
     "Hormones & sexual health": [
         "does-high-cortisol-cause-belly-fat",
@@ -403,6 +404,7 @@ CLUSTERS = {
         "are-full-body-scans-worth-it",
         "continuous-glucose-monitors-non-diabetics",
         "what-ticks-actually-do-to-your-body",
+        "whats-the-deal-with-iron-ferritin-fatigue-supplements",
     ],
 }
 
