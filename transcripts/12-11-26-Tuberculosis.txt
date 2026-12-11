@@ -1,0 +1,549 @@
+Perry Wilson (00:02)
+So, Emily, have you ever heard the term pimping as it applies to medical students?
+
+Emily Oster (00:10)
+uh n- no, and my brain's not in a great place now, so let's hope it's not what you're saying.
+
+Perry Wilson (00:14)
+Okay. All right. And this
+
+is this is one of those little um like shibboleths, little bit of uh colloquialisms that most nonmedical people wouldn't understand. But it pimping a medical student means when you're the attending, asking them questions in front of everyone else in a large group. So you know you're like so I i- i- i-.
+
+Emily Oster (00:32)
+Couldn't it come up with a different word? Cold calling, that's what we we s- in economics
+
+we call that cold calling. That's fine. Okay, go ahead. Yeah, it's nice. Nope.
+
+Perry Wilson (00:39)
+That's m- that's much more pro- I don't know, it doesn't make any sense uh but anyway,
+
+I got pimped on rounds is a common statement for a medical student. It's very stressful for them um and but I was thinking about this today, not because I'm on service and pimping my own medical students, which which which I am actually, but because back in the day, I was taught the seven answers to every diagnostic question that you get when you're pimped. So
+
+These are the seven answers. Syphilis, Lyme, lymphoma, lupus, amyloidosis, sarcoid, tuberculosis. Okay. So if you're a medical student, pay attention. Syphilis, Lyme, lupus, lymphoma, amyloidosis, salmonella, tuberculosis. These are the seven diseases that can have basically any symptom.
+
+And so, whenever you're asked by the attending, like, oh, this patient is presenting with, you know, diffuse abdominal pain and fever and a rash, you can be like, amyloidosis. And uh you it's a reasonable answer. Or you can say lupus. Or you can say sarcoid. Or you can say TB, which is what we're talking about today. And most people think of TB as just like a disease of the lungs, but as you as we'll discuss it's it's so much more.
+
+Emily Oster (02:00)
+I wanna say that if I were on the medical student receiving end of this as someone who is like a inveterate watcher of house, I would say Wilson's Disease because it's
+
+Perry Wilson (02:10)
+Oh.
+
+Emily Oster (02:11)
+always Wilson's Disease. I know it was 100% of the time when you couldn't figure it out, he would come in and be like, did you know, did you look around their eyes for the copper co- oh, Wilson's Disease. So as far as I'm
+
+Perry Wilson (02:19)
+Oh, good
+
+Emily Oster (02:20)
+concerned, most people have that actually.
+
+Perry Wilson (02:22)
+uh yeah, y- no relation, first of all um those are called Kayser-Fleischer rings around the eyes uh for for those of you. But I I was always upset about Wilson's disease because it meant that I could never name a disease for after myself because it's already it's already taken.
+
+Emily Oster (02:35)
+That's so sad. Okay. Well
+
+uh with that, let's get to a disease not named after Perry uh called tuberculosis. It's Thursday, December 10, 2026, and this is wellness actually. This week, we're asking what's the deal with tuberculosis? Perry and I will give the official smash or pass,
+
+Perry Wilson (02:55)
+Alright, you were so excited about this episode. I I
+
+Emily Oster (02:57)
+Oh my gosh.
+
+Perry Wilson (02:57)
+I feel like, you know, this is a an international scourge, a a killer of millions um but you you're raring to go um
+
+Emily Oster (03:07)
+I wanted to do this episode, and the reason is that uh all that I think the story of tuberculosis is really interesting uh and it's a place where, you know, understanding the past and the present helps us understand the future uh I don't know, I like tuberculosis is the we'll get into this, but it's killed basically more people than any other infectious disease, and not a lot of people know that.
+
+Perry Wilson (03:36)
+Yeah. It is it it is wild. It's um and I think especially for Americans, where we're relatively insulated from this, we'll discuss why it isn't in the zeitgeist as much as it certainly should be if you have a global view of humanity.
+
+Emily Oster (03:52)
+All right. So I want to start. I uh roughly, we're going to do this episode in, like, past, present, future um It's getting to be Christmas, so we'll begin with the Ghost of Christmas past um
+
+Perry Wilson (04:01)
+Nice.
+
+Emily Oster (04:01)
+But as as we open uh I would like you as the doctor on the podcast to just explain what is tuberculosis, what kind of symptoms does it have, what like how does it kill you?
+
+Perry Wilson (04:14)
+uh sure. Okay. So tuberculosis is a disease that arises from infection from a bacteria called Mycobacterium tuberculi um and it is a rather interesting bacteria notably for being incredibly slow growing um so in contrast to a bacteria like E. coli which will double every 15 minutes um MTB has a doubling time of like sixteen to twenty hours, for example. Actually makes it
+
+very hard to culture like in in the lab, so it's a little hard to test for um and also explains why the illness is so slowly progressive. And the the classic TB illness is uh disease of the lungs, although we'll get to the fact that there are many many other manifestations of TB. But if you want to go with classic old school TB, we're talking a lung infection. It's characterized by fever, night sweats, chills, cough, typically blood-tinged mucus.
+
+um my wife and I have like an inside joke whenever we're watching a movie or anything and like in act one someone coughs and you know they see like a little bit of blood in the handkerchief and they like hide it so no one can see and we're like oh that guy's dead like that's you know always the always the line um and uh it is you know the the it essentially kills you typically through its
+
+infection of the lungs to the point that you don't get enough oxygen and you die. But that process can be very slow and take months, in some cases even years um which is why historically tuberculosis lives very large in people's mentality uh because people were sick for a long time. Of course, they didn't call it tuberculosis back then. You probably heard it called consumption.
+
+Emily Oster (06:02)
+Consumption.
+
+Perry Wilson (06:03)
+Yeah. And that's because
+
+people were slowly being consumed by this disease. They would sort of waste away as they would get sicker and sicker and sicker over time um not a pleasant way to go, for sure.
+
+Emily Oster (06:18)
+So this in the kind of eighteen hundreds in Europe, this was an extremely big deal. So it's about a quarter of all deaths in the eighteen hundreds in Europe uh
+
+Perry Wilson (06:28)
+Insane.
+
+Emily Oster (06:28)
+maybe 1 billion deaths over the last two two centuries. So just an incredibly important disease in terms of numbers. And also a lot of famous people had this, even more modern famous people. So Eleanor Roosevelt died of some combination of tuberculosis and other things uh George Orwell
+
+uh Ringo Starr, he's not dead, but he did have tuberculosis as a teenager. That is an interesting fact. I mean, there's a lot of people, yes, there's a lot of people who have had tuberculosis that you have
+
+Perry Wilson (06:57)
+It's very interesting. Yeah.
+
+Emily Oster (07:01)
+that you have heard of uh
+
+So there I guess what I'm saying is that this was very i- this was very important. And when you read novels from the eighteen hundreds, people always have consumption. Consumption is like they're always
+
+Perry Wilson (07:14)
+Right, right, right, right.
+
+Emily Oster (07:15)
+going to the shore to deal with their consumption, going to bath to rest and deal with their consumption uh and sometimes that worked for a period of time and sometimes it didn't.
+
+Perry Wilson (07:26)
+Yeah. I I mean I I think it's also worth, again, talking about the historical context, that much of tuberculosis occurred before germ theory was firmly established, right? So people didn't really understand why you know a family like someone would die of this consumption disease and then maybe months later another family member would sort of develop it it w- it at at you know confined to a household. It was very eerie to people. But this all changed um
+
+On the twenty-fourth of March, 1882, like we have the specific date when TB finally became understood, and it was understood by a guy named Robert Koch, K O C H, who is probably the most famous microbiologist of all time. He um has he developed Koch's postulates, which are these four rules to show that a disease is caused by a specific infectious organism. And it's like
+
+You have to be able to isolate the organism you ha- from an animal that's sick with the disease. You have to be able to give that organism to another animal. The animal has to get that disease, you know, get the same disease and then you have to re-isolate the organism from that new animal. And if you satisfy those four things, you're like, okay, this is a transmissible infectious disease. And on March 21, 1882, he had a big symposium where uh he he sh-
+
+showed that TB is caused by this bacteria, and and to this day, World Tuberculosis Day is still March 24, and in honor of him.
+
+Emily Oster (08:56)
+And at the time, I think he thought that d- identifying this bacterium would uh would cause there to be a w- would would be a source of a cure um and he announced a few years later an idea of a remedy called tuberculin uh which unfortunately uh did not work, which is too
+
+Perry Wilson (09:16)
+It it didn't work and
+
+Emily Oster (09:17)
+bad.
+
+Perry Wilson (09:18)
+um so there's a there's an interesting story. I mean people were as you can imagine, okay, 25% of Europe is dying of this disease, okay? This is the biggest thing like there is nothing bigger since the plague, basically. And here's this doctor who's world famous already who's like I have a cure um and all you have to do is inject it under people's skin and it's gonna cure TB um
+
+There's a doctor in Britain at the time who was super excited about this. H- this was uh a a family practitioner, a very nice writer. He travels all the way to Germany to go to hear Koch speak in 1890 about this new cure. He's like trying to get in, they w- it's sold out, standing room only um He eventually just gets the notes from this presentation. And this writer uh slash physician was very um astute at
+
+like reading between the lines and actually believed that this proposed cure is unlikely to work and suggested it might only be useful for diagnosis um This writer slash physician is a guy named Arthur Conan Doyle, now Sir Sir Arthur Conan Doyle, the author of the Sherlock Holmes books. He was a doctor first before he was writing this stuff and was actually quite obsessed with TB um What Coke had invented?
+
+this tuberculin stuff became the PPD. So I I I got that. I'm not I don't think they still do it in kids. It's like a little injection you put under the skin um and you know in a day or so i- if it if it swells a lot, it's a suggestive test for uh latent TB infection um And that is what Coke thought would be the cure. And
+
+Sir Arthur Conan Doyle thought um no, your pro- your body's probably just gonna react to it and it'll be a good diagnostic test and uh he was right, cause he wrote Sherlock Holmes and he's clearly a smart guy.
+
+Emily Oster (11:14)
+Many people still get this test today. Actually, it is
+
+Perry Wilson (11:17)
+Course.
+
+Emily Oster (11:17)
+uh it is required for many kids for like summer camp and sometimes for for school um because tuberculosis is so infectious uh you will sometimes be required to show you do not have uh you do not have tuberculosis. But you know, unfortunately, this did not work as a uh this did not work as a cure.
+
+Perry Wilson (11:38)
+Yeah. And I I should say, I I kind of glossed over latent TB infection. This is really important. Actually, most people who are infected with TB have no symptoms whatsoever. They don't have consumption. They don't have a cough. They don't have fever. They have latent TB infection, which is it's sitting there. Your PPD would be positive, but you're not infectious. You can't transmit it to anyone else um but you would test positive. And uh and there is
+
+We'll get to sort of treatments. There is a treatment for that, but it's much more common to like incidentally discover that you have latent TB infection. And I don't want people to f- uh get super scared about that because it's it's a non-infectious state um of TB.
+
+Emily Oster (12:18)
+All right. So it's 1890. We thought we had a cure. We don't have a cure. People keep dying of tuberculosis uh th- we do eventually get a cure. We're going to get to that. This is a bacteria. Eventually uh there's an antibiotic cure. But I think it's i- it's interesting to note, and this relates to to really where we are in the in the present, that tuberculosis deaths do start to fall for many, many decades before the you know kind of late 1940s when there's a a when there's a cure.
+
+uh and the reason is that tuberculosis is r- really uh to some extent a disease of poverty and overcrowding and limited infectious protections. And so as people got better food and housing and less crowding and more robust immune systems, presumably, and less breathing on each other all the time, and as sick people were more likely to be isolated uh in sanitariums,
+
+the number of deaths just pretty rapidly declined uh over over the time period before before the 1940s.
+
+Perry Wilson (13:29)
+Right um yeah, framing TB as a disease of poverty is remains remains true to this day.
+
+Emily Oster (13:37)
+All right. But then so w- the the deaths are declining despite uh not having a cure. And then in 1948 uh streptomycin proves that it can uh it can be used as a cure for tuberculosis. So this trial uh which is published in the BMJ in 1948 uh took 107 young adults with acute progressive pulmonary TB.
+
+And they gave some of them streptomycin plus bed rest and some of them bed rest alone. They watched them for six months uh and the death rates were 7% on streptomycin and 27% on uh on bed rest. That is a pretty substantial uh
+
+Perry Wilson (14:24)
+Slam dunk.
+
+Emily Oster (14:25)
+improvement. Yes um it's actually not q- quite a a quite a randomized controlled trial but
+
+It's uh it's it's very close. The randomization was partially uh like for rationing reasons, they didn't have enough drug and they didn't actually tell people they were in a trial, which you're not supposed to do. You're supposed to tell people they're in a trial. No.
+
+Perry Wilson (14:48)
+That's not allowed. Yeah, streptomycin was pretty new
+
+in in 1948. It wasn't it it wasn't around that much. And so this is often referred to as the first re- modern randomized controlled trial. That's also probably not true. There are sort of other versions like this, but it it it was random. Like it ap- you know it wasn't random like, oh well I like this guy and I don't like this guy. It was like truly it was truly random but um it is interesting that no one consented uh we obviously require consent for
+
+Emily Oster (15:15)
+What was the source
+
+Perry Wilson (15:16)
+Trials now.
+
+Emily Oster (15:16)
+of
+
+um So Perry, how did they decide who would get treated and who would not?
+
+Perry Wilson (15:22)
+uh uh I
+
+mean this it's actually it's actually pretty solid which is why this trial gets so much credit as like the first real randomized trial. So so they had 109 patients um in the hospital and they randomized them based on I'm quoting here a statistical series based on random sampling numbers drawn up for each sex at each center. So this is stratified randomization by sex. So good.
+
+Emily Oster (15:44)
+Very good. Stratif- so good, the best.
+
+Perry Wilson (15:46)
+Sex and center like where they're getting treated.
+
+And the person that designed the randomization scheme was Professor Bradford Hill um I know
+
+Emily Oster (15:56)
+Of the criteria?
+
+Perry Wilson (15:57)
+of Bradford Hill criteria for causality. This guy is h- h- huge. He's huge in causality.
+
+Emily Oster (16:01)
+Man, that guy's the best. He's huge in causality, huge.
+
+Perry Wilson (16:06)
+Th- one of the first um epidemiologists to really think rigorously through like how do we know something is correlated versus causal.
+
+And he developed these Bradford Hill criteria, which everyone thinks is like two people, that's a hyphen. Nope, he gets his full first name and his full last name. It's just Bradford Hill um and he was the statistician on this trial. Pretty awesome.
+
+Emily Oster (16:26)
+I
+
+love that guy um All right. So uh so thanks Bradford Hill and friends uh for this. But then, of course, you're in 1948. Now we have a treatment for this. And sometimes with diseases, we find a treatment and then they're treated and then we don't have them anymore like the plague, which we don't have that much of uh of anymore. But it turns out tuberculosis is actually pretty tricky because the bacteria
+
+pretty quickly can become resistant as it did to streptomycin. So uh we're gonna talk about that, why tuberculosis is still here despite these uh success of this trial in the 1940s after the break.
+
+All
+
+right, we're back, and we're gonna move to the Ghost of Christmas present and talk about the question of why tuberculosis is still here despite not only having streptomycin but actually quite a lot of other antibiotics that could potentially kill uh kill tuberculosis. And it's kind of an interesting story about how how tuberculosis works.
+
+Perry Wilson (17:32)
+Totally.
+
+And now we've got to dig a little bit deeper into this mycobacterium tuberculosis. Like what is so special about this little bacteria? All I've told you so far is that it grows very slowly, which doesn't sound particularly dangerous, if anything. Yeah, right?
+
+Emily Oster (17:45)
+Makes it sounds like it would be fine, like you just have a lot of time.
+
+Perry Wilson (17:48)
+So what's interesting is that MTB uh for short, is an intracellular bacteria. So it likes to get into cells and live comfortably inside them. So
+
+When you have a bacteria in your body, macrophages, these white blood cells come around and they eat the bacteria. They sense it and they envelop it and they suck it inside into something called a phagosome, which just means like an eating pole I guess and an eating mouth. And the phagosome then gets acidified. The the macrophage pum- pumps a lot of acid into the phagosome and the bacteria like seize all the acid and like
+
+gets dissolved. I mean, it literally kind of eats it and digest it. That's how your m- macrophages work. TB knows how to exploit this. So it sits there and it waits and the macrophage comes in and it envelopes it in its phagosome. But TB has a mechanism to prevent the phagosome from being acidified. It like has its own antacid, think of it that way. So the macrophage cannot acidify the phagosome and TB just stays there quite happily in this nice enclosed space
+
+just replicating at its own leisurely rate that it does until it's made enough copies of itself to make the macrophage explode. And then that process continues and continues and continues. So this explains two things. One, why resistance tends to develop to antibiotics. So resistance often develops when bacteria are not fully treated with an antibiotic. They you you get you know this is why doctors are always like make sure you take the full course even after you're feeling better because
+
+kind of partially treating tends to let the variants of the bacteria that have a little bit of resistance live and replicate and then their daughters and sons might have a little bit more resistance and so on and so forth. So it's hard to get to these bacteria because they're kind of walled off inside macrophages. They also have an a waxy coat around themselves um so that's one reason resistance develops. The other thing this explains is why
+
+uh TB presents when you see the organs of people with these things called granulomas. And what a granuloma is, is a bunch of immune cells all in a circle surrounding something bad that it can't quite kill. So you can imagine like you know there's like some superhero and then there's you know a a ring of police officers that are kind of around it like trying to figure out how to deal with this guy. And that can happen
+
+Emily Oster (20:19)
+Super-villain.
+
+Perry Wilson (20:20)
+but
+
+Emily Oster (20:21)
+They'll be super-villain.
+
+Perry Wilson (20:23)
+Oh yeah yeah yeah I would be a super villain, sorry. I'm I'm I I have no anti-police bias, I guess, but maybe subconsciously. Okay. In any case um granulomas can happen when there's any like foreign body that is difficult to get rid of, like it can happen with um like asbestos and things like that, for
+
+Emily Oster (20:39)
+um um
+
+Perry Wilson (20:40)
+example. But TB will w- you know sit there and get surrounded by these inflammatory cells and not get killed and it all becomes gross and necrotic in there. In fact, TB
+
+The granulomas are called caseating granulomas from the Latin or Greek Latin caseus which means cheese because they kind of look like that on the inside and I'm gonna ask our producer Tamar to show you a picture of and people who are watching on video can see this of some um caseating granulomas here. This um appears to be a spleen uh so Emily for people not on video, what does this look like to you?
+
+Emily Oster (21:20)
+Yeah, it looks like when you l- leave it looks like mold, I would say. It looks like
+
+Perry Wilson (21:25)
+Okay, yeah.
+
+Emily Oster (21:26)
+a like a n- like a piece of meat covered in small or a piece of bread, like dark bread covered in small molds um It does not look like you'd hope your spleen would look, to be honest.
+
+Perry Wilson (21:33)
+Mm-hmm. And all those little s- you you don't want your spleen
+
+to look like that for sure. And and and these all these little circles are granulomas. So i- inside there there's a bunch of TB bacteria that all the you know white blood cells and stuff are trying to kill and can't.
+
+Emily Oster (21:51)
+So when the TB is latent though, it is not symptomatic, it is not contagious, your body has held it off. And actually, it's a p- surprising number I found very surprising, but uh the WHO estimated in 2014 that about 23% of the world, so that's like 1.7 billion people, had latent TB. So although the
+
+Perry Wilson (22:09)
+Yeah.
+
+Emily Oster (22:10)
+lifetime progression to disease there is only about 5-10%, there's a huge amount of people who are walking around with at least some of these granulomas sitting on some of their organs.
+
+Their body trying to fight fight this off.
+
+Perry Wilson (22:22)
+Yeah. Mo- mo- mostly it's gonna be in the in the lungs um 80% of TB infections are are pulmonary. And then 20% or so are extra pulmonary TB. I've already shown you um a spleen um but uh you know TB the reason it's an answer to uh you know when med students get pimped is because it can go to all these other organs and cause a wide variety of symptoms. So there's tuberculosis meningitis. So you can get infections in your brain um
+
+One of the great things about all the t- extra pulmonary TBs is before germ theory, before they knew that these were all the same disease, they all got different names and all the names are sort
+
+Emily Oster (22:59)
+um
+
+Perry Wilson (23:00)
+of old. So you might have heard of scrofula, which is um lymphatic TB of the neck um there's TB of the skin, which was known as lupus vulgaris uh there's POTS disease um which is tuberculosis of the spine. And um Tamara, I think I have a POTS disease picture uh for you to see there, Emily.
+
+Emily Oster (23:20)
+Wow,
+
+that is it looks like scolio- well, it looks like scoliosis. It's or t- it's yeah, it's.
+
+Perry Wilson (23:25)
+Yeah uh for those who can't probably the worst case of scoliosis you've ever seen in your life,
+
+almost a total S shape of the spine as TB erodes the uh spinal
+
+Emily Oster (23:34)
+Oof.
+
+Perry Wilson (23:35)
+joints um Pott's disease is named after Percival Pott uh who is clearly a Harry Potter character um And then uh the worst the thing we're most afraid of is called miliary TB or disseminated tuberculosis which is when it has spread through the bloodstream and gets all over the body.
+
+um even with treatment, this has about a 30% mortality rate. So again, you know, TB, yes, a disease of the lungs, but oh so much more.
+
+Emily Oster (24:04)
+So because of this uh and I think this gets to the question of why tuberculosis is still around uh it developed resistance you know e- early on to many drugs. The current treatment for tuberculosis is four drugs, the sort of standard first line is four drugs for 6 months. And for active tuberculosis,
+
+Perry Wilson (24:25)
+For active tuberculosis, just to, yeah.
+
+Emily Oster (24:27)
+yeah, for active tuberculosis is treatment of four drugs for 6 months for different
+
+uh
+
+yeah, four different medications um and generally in an ideal form, this would be like watched in person, like people would be basically treated in a co- um like an inpatient way for 6 months with four drugs or close to in- inpatient uh one of these drugs turns your sweat and your tears and your pee orange um so it's this is a fairly intensive treatment, expensive uh
+
+The drugs work slowly, and if you stop treatment early on, the tuberculosis can develop resistance to the drugs, and that's really bad.
+
+Perry Wilson (25:13)
+Yeah, hence directly observed therapy being somewhat standard, which is, you know, it's you don't necessarily need to be inpatient, but they'll have clinics where it's like every day you go to the clinic, they hand you these four pills, they watch you swallow them. And you're doing this, yeah, for six months, it's really labor intensive um but it's really important because of the tendency to develop resistance. And of course, we have resistance now, like we do across many other bacteria.
+
+So we have both multi-drug resistant TB and then we'll get to extremely drug resistant TB um multi-drug resistant TB um requires different antibiotics, although w- it's not there are antibiotics that work. There were 390,000 cases of multi-drug resistant TB in 2024 and 150,000 deaths um and part of the reason the death rate is so high is according to the WHO
+
+only about two in five people with multidrug-resistant TB actually get treated.
+
+Emily Oster (26:14)
+Yeah. I mean, this again gets to what I think is the the sort of core element of what has happened with TB over time, which is TB used to be a thing that we had everywhere, including in, you know, rich in rich countries. TB is now a disease that is much more heavily concentrated in places with a lot of poverty. And these are also places where it is extremely difficult for people to access the kind of intensive treatment that you would need to treat either standard TB or multidrug
+
+resistant TB. So coming every day to a clinic to take four pills is very difficult if you live 6 miles from the clinic uh and you don't have a car uh and that is the reality for a for a lot of these people and I think it's it's it's why this has been one of the many reasons not biological but here more economic that this has been incredibly difficult to uh to treat and to to eliminate which we are not close to.
+
+Perry Wilson (27:13)
+We
+
+are not um not at all. And uh as you pointed out to me uh a few episodes ago, TB is the world's leading infectious killer as it has been for much of much of humanity, honestly. There it was briefly displaced by COVID at the beginning of the pandemic, but it has um regained that top spot right now. You have some of the numbers
+
+Emily Oster (27:39)
+Yes. So uh so about 10 in 2024, 10.7 million people got sick, 1.23 million people died. That's 2024 alone um there are, of course, the standard risk factors, HIV, malnutrition, diabetes, smoking, alcohol uh et cetera um the U.S. I think this is this is interesting. So cases in the U.S. have ridden risen every year. There was a COVID low of about seven seven thousand, but in 2024, the U.S. had 10,000 cases of
+
+Of TB. So it is a thing we see here, not, of course, to the same extent that uh we see elsewhere.
+
+Perry Wilson (28:16)
+Yeah, it's as a as a doctor in the U.S. like I will see a case from time to time. I'll see many more patients in the hospital where we're ruling out TB because they have some weird syndrome
+
+Emily Oster (28:26)
+um uh
+
+Perry Wilson (28:27)
+and it as I said TB is always kind of on one on this list of in the differential diagnosis. So they're on a negative pressure room, you're wearing an N 95 mask when you go in and stuff like that. I actually was doing that just today um so uh
+
+But it's still it's still quite rare, and honestly, most of the active TB cases we see in the U.S. are from people who have traveled outside the country where TB is more common.
+
+Emily Oster (28:53)
+And I just want to say one thing before we get to sort of where this is going to go in in the future, which is you know we talk a lot about treatment of uh treatment of TB and people who have it. But when we think about prevention, so one of the trials that's shown reasonable success at prevention is giving people food. So this is a trial in in India, which looked at transmission to household contacts. So they have people with TB and the question is do you transmit to to household contacts and uh
+
+There was a f- a significant and you know reasonably sized effect about a a 40% reduction in new TB cases from giving people monthly food baskets. And
+
+Perry Wilson (29:31)
+um um
+
+Emily Oster (29:32)
+you know there's some different reasons why that why that might be but that suggests that there is more that could be done even beyond drugs to try to support people in poverty that would have impacts on TB among of course many other potentially good outcomes.
+
+Perry Wilson (29:46)
+Yeah,
+
+malnutrition is such an important um risk factor here um I I love that trial, you know, I mean, food talk about food is medicine, right um Interestingly uh you know, people have looked at micronutrients as potential preventatives for TB with much less success. So rather famous trial in 2020 appeared in the New England Journal of Medicine where they took um eighty-nine hundred school children in Mongolia, most of whom were vitamin D deficient.
+
+and randomized them to Vitamin D versus placebo and followed to see who would develop TB um and it was uh 3.6% in the Vitamin D group versus 3.3% in the placebo group, no statistical difference there, which adds to my ever-growing list of Vitamin D supplementation trials which failed to meet their primary outcome.
+
+Emily Oster (30:36)
+It is a long list and that's keeps going. Yes.
+
+Perry Wilson (30:38)
+It keeps going. See the sun episode for more talk
+
+about vitamin D supplementation and how it doesn't seem to work for anything.
+
+Emily Oster (30:47)
+Okay. So let's move to uh let's move to the future. So what i- what does tuberculosis have for us in the future? So one question I think many people may have is, you know, why where is the vaccine? Now this
+
+Perry Wilson (30:59)
+Yeah.
+
+Emily Oster (31:00)
+is a bacteria and you know we don't as frequently have vaccines for bacterial disease, but we have many we have many.
+
+Perry Wilson (31:04)
+We have some, we have n- s- strap pneumo. Yeah. Yeah.
+
+Emily Oster (31:07)
+And we do have a uh a vaccine for TB uh the BCG vaccine is a live
+
+weakened
+
+form of the tuberculosis, the bovine tuberculosis uh see raw milk,
+
+Perry Wilson (31:21)
+See the milk episode?
+
+Emily Oster (31:23)
+something you can get from raw milk um and this was first used in the 1920s, part of a long list of vaccines that came out of cows. It's not a long list, it's just one, right? Isn't that where we got the small- smallpox? Smallpox, yeah
+
+Perry Wilson (31:36)
+uh well we have s- smallpox too, yeah. Yep.
+
+Emily Oster (31:39)
+um at any rate uh this was first used in the 1920s um and this does, you know, have
+
+Some significant protective effect for uh for infants um it doesn't so it has some pr- significant protective effect for infants and children.
+
+Perry Wilson (31:55)
+Yeah, yeah, i- i- it's
+
+the the efficacy in adults is really all over the map for BCG. Like there are some studies which show it might be 80% effective at preventing TB, which would be like an amazing, like that's a great vaccine. And then other trials I found which show zero efficacy whatsoever. And it's i- it's very hard for me to actually like wrap my head around why it would work in some cases and not. It does seem it's pretty effective for infants, like in in areas where you know when um
+
+when TB is endemic and a mother might have tuberculosis um when she's giving birth that the BCG does seem quite effective. And there are many countries where BCG is just part of the routine vaccination schedule, just not in the United States. And that led to some interesting findings and honestly things that really extend into the wellness space because BCG people don't yes, in theory, it's a vaccine uh potentially effective vaccine against tuberculosis, but
+
+people have attached much more uh benefit to it than I I think the data might suggest. And in part, it's because we have these countries that some countries vaccinated everyone with BCG and some don't. And you can use that data to make some inferences and
+
+This happened in COVID, for example, where a study came out looking at the death rates from COVID by country, right, just like the raw death rate by country. And there was an association between countries that used BCG vaccination and lower death rates. And so you can draw the line and be like uh therefore, BCG vaccination does something to prevent death from from COVID.
+
+Emily Oster (33:32)
+Just like ice cream and murders, Perry, ice cream and murders.
+
+Perry Wilson (33:35)
+Ice cream sales go up as murders go up, this is true.
+
+um because it's summertime when people do more murdering and it's hot um But fortunately, we actually have the answer here because based on that observational data, there was a randomized placebo-controlled trial um during COVID, appearing in the New England Journal of Medicine, about 4,000 health care workers, so high-risk people, half of them got BCG vaccine, half of them got placebo, and the outcome was symptomatic COVID and severe COVID, and there was no difference in either symptomatic or severe COVID
+
+um based on the BCG vaccine. So just a a classic example of what we would call the ecologic fallacy when you when you draw associations based on these broad countrywide numbers that doesn't actually work in practice. But people have used this like BCG variation around the globe to make all sorts of claims about benefits of BCG beyond tuberculosis.
+
+Emily Oster (34:33)
+bladder
+
+cancer, Alzheimer's, I mean, there's all kinds of stuff in the evidence when we look at it more carefully, largely has not supported that.
+
+Perry Wilson (34:40)
+Well, it's interes- I mean, bladder cancer, bladder cancer actually probably does work um And maybe it's worth diving into that a little bit because um because BCG vacci- so so the way BCG is used in bladder cancer is is not like they inject it into your arm um You you've got a bladder cancer and they go in surgically and they remove as much tumor as they can and then they
+
+infuse a bunch of BCG into your bladder, like directly into the bladder in quite high doses. And the reason is that the the bacter- BCG is a weakened vaccine. It's alive. It's it's a it's a very weakened form of strep bovis uh strep bovis. It's a very weakened form of mycobacterium bovis um but it is alive and it binds to your bladder wall and it angries it up. It increases inflammation just like
+
+Well, just like giving someone a PPD shot if they have TB, right? Like the immune system activates against that. And that inflammation and immune stimulation appears to reduce the risk of bladder cancer recurrence. In fact, it's kind of an immunotherapy if you think about it, right? Like like it preceded modern immunotherapies. And I actually su- suspect even in bladder cancer, it will be replaced by the modern immunotherapy agents. But bladder cancer, we've got
+
+some evidence and it is in common practice for BCG. But that's really it. You will see influencers talking about it for everything else, particularly Alzheimer's. And one of the reasons they talk about it for Alzheimer's is because if you look at people with bladder cancer, some of whom got BCG for the as part of their routine treatment, not randomized, just some of them got BCG and some of them didn't. The ones who got BCG for their bladder cancer
+
+had a lower rate of Alzheimer's in the future, but that's like super dependent on who d- doctors decide is gonna get BCG, right? Like it's it's not great data.
+
+Emily Oster (36:43)
+Yeah um there are some. Okay. So BCG, I I actually think is a very I mean it is of course a very interesting vaccine because of all these because of all these discussions. But it is not a vaccine so current vaccine solution for adults at least uh there are a bunch of new vaccine candidates uh in the pipeline um including uh one called M
+
+72 where there's a New England Journal of Medicine paper in 2019 which has a Phase two B trial, randomized placebo-controlled uh in run in a number of countries in in Africa uh which actually found efficacy of the vaccine of about 49%, which is like a reasonable reasonable efficacy, similar safety uh safety result. This isn't a very big trial. The trial is not
+
+th- about thirty-five hundred people, but there's only 39 cases uh so they're gonna need to run a larger Phase three trial. I am not sure where that pipeline is. This sort of gets into, like, how are drug companies choosing to prioritize different things. The uh this is a Golasco SmithKline medication, and it shares some components of the vaccine with the shingles vaccine.
+
+Shingles vaccine is much more popular and easier to sell in richer countries and as a result uh probably going to get most of that supply. So that's fun.
+
+Perry Wilson (38:17)
+Yeah um this
+
+is an interesting space where um the Gates Foundation, the Bill and Melinda Gates Foundation has actually licensed some of these vaccines to like with the express um plan if they do work in the Phase three trials that they would just like make an end run around pharmaceutical companies and have them manufactured using like generic manufacturing plants and distribute them in Africa themselves so which is fine.
+
+Emily Oster (38:44)
+The Gates Foundation does a lot of good, a lot of good work in that space um A couple of final notes on this uh I think not to like hammer the complaints about the global efforts to uh fight TB, but uh the U.S. did uh cut a lot of global TB funding in 2025 when they made a lot of other
+
+uh
+
+a lot of other cuts. It's very confusing. A lot of USAID grants uh were terminated. Some of them may have gotten other funding. People have tried to estimate, you know, what are the potential impacts of the funding declines and estimated things like you know, an extra five hundred and thirty-eight thousand TB deaths by 2035, maybe 2.2 million extra deaths by 2030 modeling like this is very difficult
+
+uh to do, but I think it's worth saying, you know, treating TB in uh in poverty in poor countries is expensive and generally not something that those countries themselves are able to finance and has been an an important activity of the U.S uh aid budget, which now is much smaller than it once was.
+
+Perry Wilson (39:52)
+Yeah. Well, I mean, USAID doesn't even exist, although some some of the money
+
+Emily Oster (39:55)
+Really exist, right.
+
+Perry Wilson (39:56)
+is still there under the State Department. But yeah, I mean, this is a real, I think, black spot among among several black spots on the doge efforts to, you know, cut out government inefficiency. Like these programs really do save a lot of lives. And it's interesting, as I was reading through the history of like the doge cuts to the TB programs, a lot of them were overturned like within
+
+You know, days or or weeks, and and not by the c- courts, but like by the State Department or or or or other people. And it was almost like, you know, these things would get cut and then someone would be like uh this is going to result in 100,000 deaths and you know a few days would pass, they'd be like, okay, turn it back on. And it was just really disorganized and
+
+A lot of but it created an environment where a lot of these programs weren't even sure like w- are we funded, are we not, like can we distribute medications, can we not and I I think we haven't seen sort of the the full ramifications of this yet um but we will.
+
+Emily Oster (40:56)
+Fun uh final point, probably the scariest point in this episode, is uh extensively drug-resistant TB. So uh
+
+Perry Wilson (41:08)
+Yeah.
+
+Emily Oster (41:09)
+there is multi-drug resistant TB, which resist some of the first line treatments uh and then you have to use other more complicated uh treatments. There are then
+
+extensively
+
+drug-resistant TB cases, which are rare but not none of them uh where it's really, really difficult to treat. It's very patient-specific. It depends what you're resistant to. A lot of those cases are fatal.
+
+Perry Wilson (41:42)
+Yes um we have uh 25,000 XDR extensively drug-resistant TB cases per year and rising um Mostly, this is actually in the former Soviet Union countries. Moldova has the highest risk and then and then there's Belarus, Azerbaijan, Kazakhstan. So not the African predominance that we see in other TB cases um This is really concerning. I mean there there there are there is now an oral regimen or there are often oral regimens
+
+for XDR-TB, but there may not be for long because as we pointed out, TB does tend to find resistance pathways um and the sort of scary thing will be if it moves into where we only have IV antibiotics to treat this, which becomes much more complicated. And then of course there is the possibility that there will be variants where we have no antibiotics to treat um and then it you start to worry that we're all the way back in the eighteen hundreds again.
+
+Emily Oster (42:41)
+All right, that's it, I think, on TB uh global most highest infectious disease killer, past, present and future uh Perry, smash or pass TB? Pass.
+
+Perry Wilson (42:54)
+TB. Well, I'll pass, Emily. I'm
+
+gonna I'm gonna pass. I'm gonna pass on TB um We could do without it. We don't need it. And maybe the important thing to remember is that we have ways of getting rid of it if we only had the will. Emily, TB, smash
+
+Emily Oster (43:11)
+Yeah.
+
+Perry Wilson (43:12)
+or pass.
+
+Emily Oster (43:13)
+Ditto. I'm definitely a uh pass on on TV, and I uh hope the world will be more of a pass on TV.
+
+Perry Wilson (43:21)
+Here here, that is it for tuberculosis.
+
+All right. That's it for us today. Stick with us next week when we'll ask what's the deal with chronic traumatic encephalopathy or CTE.
+
