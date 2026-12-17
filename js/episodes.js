@@ -70,6 +70,8 @@
 
     { slug: 'whats-the-deal-with-iron-ferritin-fatigue-supplements', title: 'What\'s the deal with iron? Ferritin, fatigue, and when supplements actually help' },
 
+    { slug: 'what-is-tuberculosis-why-still-deadliest-infection', title: 'What\'s the deal with tuberculosis? Why the world\'s deadliest infection is still here' },
+
   ];
 
   const linkStyle = 'font-family:var(--font-mono);font-size:0.85rem;color:var(--color-accent);text-decoration:none;';
