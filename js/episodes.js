@@ -72,6 +72,8 @@
 
     { slug: 'what-is-tuberculosis-why-still-deadliest-infection', title: 'What\'s the deal with tuberculosis? Why the world\'s deadliest infection is still here' },
 
+    { slug: 'what-is-the-deal-with-cte-football-brain-injury', title: 'What\'s the deal with CTE? What the evidence says about football, soccer, and kids\' brains' },
+
   ];
 
   const linkStyle = 'font-family:var(--font-mono);font-size:0.85rem;color:var(--color-accent);text-decoration:none;';

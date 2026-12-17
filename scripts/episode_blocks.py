@@ -382,6 +382,7 @@ CLUSTERS = {
         "is-moderate-drinking-actually-bad-for-you",
         "is-fluoride-in-water-safe-and-does-it-still-work",
         "can-you-actually-cheat-death",
+        "what-is-the-deal-with-cte-football-brain-injury",
     ],
     "Environmental exposures & health scares": [
         "are-microplastics-actually-harming-your-health",
