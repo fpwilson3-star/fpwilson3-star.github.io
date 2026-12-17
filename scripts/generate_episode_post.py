@@ -590,8 +590,14 @@ def fetch_episode_link(date_iso, episode_title=None):
     first; a date-proximity match is only accepted when the episode name
     shares a topic word with the article's episode title, because episodes
     can air on adjacent days and the nearest date alone can pick the wrong
-    one. Returns the episode URL, or None to fall back to the show page
-    (e.g. when the article is generated before the episode is live on Apple).
+    one. Returns (episode URL, Apple's episode title), or (None, None) to fall
+    back to the show page (e.g. when the article is generated before the
+    episode is live on Apple).
+
+    The caller must use Apple's title, not the model's, as the page's episode
+    title: build_home_articles.py links the homepage's latest episode to its
+    article by exact match on that title, and the model's version drifts (the
+    CTE episode lost '(CTE)', so the homepage link silently never appeared).
     """
     import urllib.request
 
@@ -621,7 +627,7 @@ def fetch_episode_link(date_iso, episode_title=None):
             exact = [i for _, i in episodes if norm(i['trackName']) == norm(episode_title)]
             if len(exact) == 1:
                 print(f"[episode] matched Apple episode by title: {exact[0]['trackName']}")
-                return exact[0]['trackViewUrl']
+                return exact[0]['trackViewUrl'], exact[0]['trackName']
 
         best = None
         for released, item in episodes:
@@ -633,13 +639,13 @@ def fetch_episode_link(date_iso, episode_title=None):
             if episode_title and not (topic_words(episode_title) & topic_words(name)):
                 print(f"[episode] nearest-dated episode '{name}' does not match topic "
                       f"'{episode_title}'; using show link rather than risk a mislink.")
-                return None
+                return None, None
             print(f"[episode] matched Apple episode: {name} ({best[1]['releaseDate'][:10]})")
-            return best[1]['trackViewUrl']
+            return best[1]['trackViewUrl'], name
         print(f"[episode] no Apple episode within 3 days of {date_iso}; using show link.")
     except Exception as e:
         print(f"[episode] iTunes lookup failed ({e}); using show link.")
-    return None
+    return None, None
 
 
 YOUTUBE_CHANNEL_ID = 'UCu4OHd94MHqjlMp_Mgks84w'  # @fperrywilson
@@ -1217,8 +1223,15 @@ def main():
     headline = data['headline']
     print(f"Generated: '{headline}' → podcast/{slug}.html")
 
-    episode_url = fetch_episode_link(date_iso, data['episode_title'])
+    episode_url, apple_title = fetch_episode_link(date_iso, data['episode_title'])
+    # The video lookup keeps the model's title: its topic-word overlap is
+    # scored against this title's words, and it has matched reliably.
     video_id = fetch_episode_video(data['episode_title'])
+    if apple_title and apple_title.strip() != data['episode_title'].strip():
+        print(f"[episode] using Apple's episode title '{apple_title.strip()}' "
+              f"in place of the model's '{data['episode_title']}'")
+    if apple_title:
+        data['episode_title'] = apple_title.strip()
 
     # Write episode page
     episode_html = build_episode_html(data, date_iso, date_display,
