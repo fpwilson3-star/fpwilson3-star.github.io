@@ -397,9 +397,11 @@ CLUSTERS = {
         "is-organic-food-actually-better",
         "are-artificial-food-dyes-bad-for-you",
         "whats-the-deal-with-milk",
+        "what-is-tuberculosis-why-still-deadliest-infection",
     ],
     "Health technology": [
         "how-mrna-vaccines-work",
+        "what-is-tuberculosis-why-still-deadliest-infection",
     ],
     "Screening & diagnostics": [
         "are-full-body-scans-worth-it",

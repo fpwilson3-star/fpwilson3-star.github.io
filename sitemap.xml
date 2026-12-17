@@ -253,6 +253,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://fperrywilson.com/podcast/what-is-tuberculosis-why-still-deadliest-infection.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://fperrywilson.com/podcast/what-is-the-deal-with-cte-football-brain-injury.html</loc>
     <lastmod>2026-12-17</lastmod>
     <changefreq>yearly</changefreq>
@@ -302,13 +308,13 @@
   </url>
   <url>
     <loc>https://fperrywilson.com/podcast/topics/environmental-exposures-health-scares.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://fperrywilson.com/podcast/topics/health-technology.html</loc>
-    <lastmod>2026-07-02</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
