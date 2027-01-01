@@ -74,6 +74,8 @@
 
     { slug: 'what-is-the-deal-with-cte-football-brain-injury', title: 'What\'s the deal with CTE? What the evidence says about football, soccer, and kids\' brains' },
 
+    { slug: 'are-carbs-actually-bad-for-you', title: 'Are carbs actually bad for you?' },
+
   ];
 
   const linkStyle = 'font-family:var(--font-mono);font-size:0.85rem;color:var(--color-accent);text-decoration:none;';
