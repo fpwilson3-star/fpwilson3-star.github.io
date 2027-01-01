@@ -329,6 +329,7 @@ CLUSTERS = {
         "does-bovine-colostrum-actually-work",
         "what-does-the-sun-actually-do-to-your-health",
         "whats-the-deal-with-iron-ferritin-fatigue-supplements",
+        "are-carbs-actually-bad-for-you",
     ],
     "Hormones & sexual health": [
         "does-high-cortisol-cause-belly-fat",
@@ -353,6 +354,7 @@ CLUSTERS = {
         "is-organic-food-actually-better",
         "are-artificial-food-dyes-bad-for-you",
         "whats-the-deal-with-milk",
+        "are-carbs-actually-bad-for-you",
     ],
     "Biohacking & recovery trends": [
         "cold-plunges-saunas-health-benefits",
